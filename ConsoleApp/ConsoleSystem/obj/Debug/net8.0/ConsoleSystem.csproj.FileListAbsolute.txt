@@ -1,0 +1,14 @@
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\bin\Debug\net8.0\ConsoleSystem.exe
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\bin\Debug\net8.0\ConsoleSystem.deps.json
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\bin\Debug\net8.0\ConsoleSystem.runtimeconfig.json
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\bin\Debug\net8.0\ConsoleSystem.dll
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\bin\Debug\net8.0\ConsoleSystem.pdb
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\obj\Debug\net8.0\ConsoleSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\obj\Debug\net8.0\ConsoleSystem.AssemblyInfoInputs.cache
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\obj\Debug\net8.0\ConsoleSystem.AssemblyInfo.cs
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\obj\Debug\net8.0\ConsoleSystem.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\obj\Debug\net8.0\ConsoleSystem.dll
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\obj\Debug\net8.0\refint\ConsoleSystem.dll
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\obj\Debug\net8.0\ConsoleSystem.pdb
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\obj\Debug\net8.0\ConsoleSystem.genruntimeconfig.cache
+C:\Users\MSI\Desktop\Course-Application\ConsoleApp\ConsoleSystem\obj\Debug\net8.0\ref\ConsoleSystem.dll
