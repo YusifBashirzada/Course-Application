@@ -3,24 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\repositorylayer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{229EFD6C-1562-4C32-8879-3A7AC6145D67}|ConsoleSystem\\ConsoleSystem.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\consolesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229EFD6C-1562-4C32-8879-3A7AC6145D67}|ConsoleSystem\\ConsoleSystem.csproj|solutionrelative:consolesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\repositorylayer\\repositories\\implementations\\coursegrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\implementations\\coursegrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9566AC15-959B-4FCF-A071-EFDAE9344AC7}|DomainLayer\\DomainLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9566AC15-959B-4FCF-A071-EFDAE9344AC7}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\repositorylayer\\repositories\\implementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\implementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\repositorylayer\\repositories\\exceptions\\notfoundexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\exceptions\\notfoundexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\repositorylayer\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{229EFD6C-1562-4C32-8879-3A7AC6145D67}|ConsoleSystem\\ConsoleSystem.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\consolesystem\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{229EFD6C-1562-4C32-8879-3A7AC6145D67}|ConsoleSystem\\ConsoleSystem.csproj|solutionrelative:consolesystem\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,72 +22,44 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "RepositoryLayer\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "RepositoryLayer\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "CourseGroup.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\DomainLayer\\Entities\\CourseGroup.cs",
+              "RelativeDocumentMoniker": "DomainLayer\\Entities\\CourseGroup.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\DomainLayer\\Entities\\CourseGroup.cs",
+              "RelativeToolTip": "DomainLayer\\Entities\\CourseGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T19:19:12.705Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-10T06:54:45.604Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "NotFoundExceptions.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Exceptions\\NotFoundExceptions.cs",
-              "RelativeDocumentMoniker": "RepositoryLayer\\Repositories\\Exceptions\\NotFoundExceptions.cs",
-              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Exceptions\\NotFoundExceptions.cs",
-              "RelativeToolTip": "RepositoryLayer\\Repositories\\Exceptions\\NotFoundExceptions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ConsoleSystem\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ConsoleSystem\\Program.cs",
+              "RelativeToolTip": "ConsoleSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T19:04:41.81Z",
+              "WhenOpened": "2026-04-10T06:09:45.832Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "StudentRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Implementations\\StudentRepository.cs",
-              "RelativeDocumentMoniker": "RepositoryLayer\\Repositories\\Implementations\\StudentRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Implementations\\StudentRepository.cs",
-              "RelativeToolTip": "RepositoryLayer\\Repositories\\Implementations\\StudentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAuAAAAAAAAAA==",
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ConsoleSystem\\Helpers\\Helper.cs",
+              "RelativeDocumentMoniker": "ConsoleSystem\\Helpers\\Helper.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ConsoleSystem\\Helpers\\Helper.cs",
+              "RelativeToolTip": "ConsoleSystem\\Helpers\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T18:21:52.283Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CourseGroupRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Implementations\\CourseGroupRepository.cs",
-              "RelativeDocumentMoniker": "RepositoryLayer\\Repositories\\Implementations\\CourseGroupRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Implementations\\CourseGroupRepository.cs",
-              "RelativeToolTip": "RepositoryLayer\\Repositories\\Implementations\\CourseGroupRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T18:21:41.016Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Interfaces\\IRepository.cs",
-              "RelativeDocumentMoniker": "RepositoryLayer\\Repositories\\Interfaces\\IRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Interfaces\\IRepository.cs",
-              "RelativeToolTip": "RepositoryLayer\\Repositories\\Interfaces\\IRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T18:04:57.124Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-10T06:04:48.819Z"
             }
           ]
         }
