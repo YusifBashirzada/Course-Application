@@ -8,7 +8,12 @@ namespace ServiceLayer.Services.Implementations
     {
         private CourseGroupRepository  _coursegrouprepository;
         private int _count = 1;
-        public CourseGroup Create(CourseGroup courseGroup)
+
+        public CourseGroupService()
+        {
+            _coursegrouprepository = new CourseGroupRepository();
+        }
+        public CourseGroup CreateGroup(CourseGroup courseGroup)
         {
             courseGroup.Id = _count;
 
@@ -19,17 +24,21 @@ namespace ServiceLayer.Services.Implementations
             return courseGroup;
         }
 
-        public void Delete(int id)
+        public void DeleteGroup(int id)
         {
             throw new NotImplementedException();
         }
 
-        public CourseGroup GetById(int id)
+        public CourseGroup GetGroupById(int id)
         {
-            throw new NotImplementedException();
+            CourseGroup courseGroup = _coursegrouprepository.Get(c => c.Id == id);
+
+            if (courseGroup is null) return null;
+
+            return courseGroup;
         }
 
-        public CourseGroup Update(int id, CourseGroup courseGroup)
+        public CourseGroup UpdateGroup(int id, CourseGroup courseGroup)
         {
             throw new NotImplementedException();
         }

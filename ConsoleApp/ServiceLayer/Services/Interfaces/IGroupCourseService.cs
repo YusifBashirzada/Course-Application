@@ -4,9 +4,9 @@ namespace ServiceLayer.Services.Interfaces
 {
     public interface IGroupCourseService
     {
-        CourseGroup Create(CourseGroup courseGroup);
-        CourseGroup Update(int id, CourseGroup courseGroup);
-        void Delete(int id);
-        CourseGroup GetById(int id);
+        CourseGroup CreateGroup(CourseGroup courseGroup);
+        CourseGroup UpdateGroup(int id, CourseGroup courseGroup);
+        void DeleteGroup(int id);
+        CourseGroup GetGroupById(int id);
     }
 }

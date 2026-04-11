@@ -20,6 +20,11 @@ namespace RepositoryLayer.Repositories.Implementations
            }
         }
 
+        public void Update(CourseGroup data)
+        {
+            throw new NotImplementedException();
+        }
+
         public void Delete(CourseGroup data)
         {
             throw new NotImplementedException();
@@ -27,15 +32,10 @@ namespace RepositoryLayer.Repositories.Implementations
 
         public CourseGroup Get(Predicate<CourseGroup> predicate)
         {
-            throw new NotImplementedException();
+            return predicate != null ? AppDbContext<CourseGroup>.datas.Find(predicate) : null;
         }
 
         public List<CourseGroup> GetAll(Predicate<CourseGroup> predicate)
-        {
-            throw new NotImplementedException();
-        }
-
-        public void Update(CourseGroup data)
         {
             throw new NotImplementedException();
         }
