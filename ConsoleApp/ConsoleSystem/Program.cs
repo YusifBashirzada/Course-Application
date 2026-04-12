@@ -9,6 +9,8 @@ namespace ConsoleSystem
         {
             CourseGroupController courseGroupController = new();
 
+            StudentController studentController = new();
+
             Helper.PrintConsole(ConsoleColor.Blue, "Select one option: \n");
 
             GetMenus();
@@ -28,25 +30,48 @@ namespace ConsoleSystem
                         case 1:
                             courseGroupController.CreateGroup();
                             goto SelectOption;
-                            break;
                         case 2:
                             courseGroupController.UpdateGroup();
-                            break;
+                            goto SelectOption;
                         case 3:
                             courseGroupController.DeleteGroup();
-                            break;
+                            goto SelectOption;
                         case 4:
                             courseGroupController.GetGroupById();
-                            break;
+                            goto SelectOption;
                         case 5:
                             courseGroupController.GetAllGroupsByTeacher();
-                            break;
+                            goto SelectOption;
                         case 6:
                             courseGroupController.GetAllGroupsByRoom();
-                            break;
+                            goto SelectOption;
                         case 7:
                             courseGroupController.GetAllGroups();
-                            break;
+                            goto SelectOption;
+                        case 8:
+                            studentController.CreateStudent();
+                            goto SelectOption;
+                        case 9:
+                            studentController.UpdateStudent();
+                            goto SelectOption;
+                        case 10:
+                            studentController.GetStudentById();
+                            goto SelectOption;
+                        case 11:
+                            studentController.DeleteStudent();
+                            goto SelectOption;
+                        case 12:
+                            studentController.GetStudentsByAge();
+                            goto SelectOption;
+                        case 13:
+                            studentController.GetAllStudentsByGroupId();
+                            goto SelectOption;
+                        case 14:
+                            courseGroupController.SearchGroup();
+                            goto SelectOption;
+                        case 15:
+                            studentController.SearchStudent();
+                            goto SelectOption;
 
                     }
                 }

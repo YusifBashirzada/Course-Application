@@ -4,9 +4,13 @@ namespace ServiceLayer.Services.Interfaces
 {
     public interface IStudentService
     {
-        Student Create(Student student);
-        Student Update(int id, Student student);
-        void Delete(int id);
-        Student GetById(int id);
+        Student CreateStudent(Student student);
+        Student UpdateStudent(int id, Student student);
+        Student GetStudentById(int id);
+        void DeleteStudent(int id);
+        List<Student> GetStudentsByAge(int age);
+        List<Student> GetAllStudentsByGroupId(int groupId);
+        List<Student> Search(string text);
+
     }
 }

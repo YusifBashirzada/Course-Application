@@ -10,23 +10,47 @@ namespace ConsoleSystem.Controllers
 
         public void CreateGroup()
         {
-            Helper.PrintConsole(ConsoleColor.Blue, "Add CourseGroup Name");
+        SelectCorrectGroupName:  Helper.PrintConsole(ConsoleColor.Blue, "Add CourseGroup Name");
 
             string courseGroupName = Console.ReadLine();
 
-        SelectCorrectTeacher: Helper.PrintConsole(ConsoleColor.Blue, "Add CourseGroup Teacher");
+            if (string.IsNullOrWhiteSpace(courseGroupName))
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Please Add correct name");
+                goto SelectCorrectGroupName;
+            }
+            else if (string.IsNullOrWhiteSpace(courseGroupName) || !char.IsLetter(courseGroupName[0])) {
+                Helper.PrintConsole(ConsoleColor.Red, "First character of course group name must start with a letter");
+                goto SelectCorrectGroupName;
+            }
+
+            SelectCorrectTeacher: Helper.PrintConsole(ConsoleColor.Blue, "Add CourseGroup Teacher");
 
             string courseGroupTeacher = Console.ReadLine();
 
-            foreach (char item in courseGroupTeacher)
+            if (string.IsNullOrWhiteSpace(courseGroupTeacher))
             {
-                bool isItem = int.TryParse(item.ToString(), out int GroupTeacher);
-                if (isItem)
+                Helper.PrintConsole(ConsoleColor.Red, "Please Add correct Teacher name");
+                goto SelectCorrectTeacher;
+            }
+            else if (!char.IsUpper(courseGroupTeacher[0]) && !int.TryParse(courseGroupTeacher, out int teacher))
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "The first letter of the name must be capitalized.");
+                goto SelectCorrectTeacher;
+            }
+            else
+            {
+                foreach (char item in courseGroupTeacher)
                 {
-                    Helper.PrintConsole(ConsoleColor.Red, "Add correct Teacher Name type");
-                    goto SelectCorrectTeacher;
+                    bool isItem = int.TryParse(item.ToString(), out int GroupTeacher);
+                    if (isItem)
+                    {
+                        Helper.PrintConsole(ConsoleColor.Red, "Add correct Teacher Name type");
+                        goto SelectCorrectTeacher;
+                    }
                 }
             }
+
 
         SelectCorrectRoom: Helper.PrintConsole(ConsoleColor.Blue, "Add CourseGroup Room");
 
@@ -36,8 +60,12 @@ namespace ConsoleSystem.Controllers
 
             bool iscourseGroupRoom = int.TryParse(courseGroupRoom, out GroupRoom);
 
-
-            if (iscourseGroupRoom)
+            if (string.IsNullOrWhiteSpace(courseGroupRoom))
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Please Add correct Room");
+                goto SelectCorrectRoom;
+            }
+            else if (iscourseGroupRoom)
             {
                 CourseGroup courseGroup = new CourseGroup { Name = courseGroupName, Teacher = courseGroupTeacher, Room = GroupRoom };
 
@@ -53,7 +81,104 @@ namespace ConsoleSystem.Controllers
 
         public void UpdateGroup()
         {
+        SelectCorrectGroupId: Helper.PrintConsole(ConsoleColor.Blue, "Add CourseGroup Id");
 
+            string courseGroupId = Console.ReadLine();
+
+            if(string.IsNullOrWhiteSpace(courseGroupId))
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Update operation canceled!");
+                goto SelectCorrectGroupId;
+            }
+
+            int id;
+
+            bool isCourseGroupId = int.TryParse(courseGroupId, out id);
+
+            if (isCourseGroupId)
+            {
+                var findCourseGroup = _courseGroupService.GetGroupById(id);
+
+                if (findCourseGroup != null)
+                {
+                SelectCorrectNewGroupName: Helper.PrintConsole(ConsoleColor.Blue, $"Current Name: {findCourseGroup.Name}. Add new Course Group Name");
+
+                    string courseGroupNewName = Console.ReadLine();
+
+                    if (string.IsNullOrWhiteSpace(courseGroupNewName) || !char.IsLetter(courseGroupNewName[0]))
+                    {
+                        Helper.PrintConsole(ConsoleColor.Red, "First character of course group name must start with a letter");
+                        goto SelectCorrectNewGroupName;
+                    }
+                    else if (string.IsNullOrWhiteSpace(courseGroupNewName))
+                    {
+                        courseGroupNewName = findCourseGroup.Name;
+                    }
+
+                SelectCorrectNewTeacher: Helper.PrintConsole(ConsoleColor.Blue, $"Current Teacher: {findCourseGroup.Teacher}. Add new Course Group Teacher");
+
+                    string courseGroupNewTeacher = Console.ReadLine();
+
+                    if (!char.IsUpper(courseGroupNewTeacher[0]) && !int.TryParse(courseGroupNewTeacher, out int newteacher))
+                    {
+                        Helper.PrintConsole(ConsoleColor.Red, "The first letter of the name must be capitalized.");
+                        goto SelectCorrectNewTeacher;
+                    }
+                    else
+                    {
+                        foreach (char item in courseGroupNewTeacher)
+                        {
+                            bool isItem = int.TryParse(item.ToString(), out int GroupNewTeacher);
+                            if (isItem)
+                            {
+                                Helper.PrintConsole(ConsoleColor.Red, "Add correct Teacher Name type");
+                                goto SelectCorrectNewTeacher;
+                            }
+                        }
+                    }
+
+                SelectCorrectRoom:  Helper.PrintConsole(ConsoleColor.Blue, $"Current Room: {findCourseGroup.Room}. Add new Course Group Room");
+
+                    string courseGroupNewRoom = Console.ReadLine();
+
+                    int Room = findCourseGroup.Room;
+
+                    if (!string.IsNullOrWhiteSpace(courseGroupNewRoom))
+                    {
+                        bool isRoom = int.TryParse(courseGroupNewRoom, out Room);
+
+                        if (!isRoom)
+                        {
+                            Helper.PrintConsole(ConsoleColor.Red, "Add correct room type");
+                            goto SelectCorrectRoom;
+                        }
+                    }
+
+                    CourseGroup courseGroup = new CourseGroup() { Name = courseGroupNewName, Teacher = courseGroupNewTeacher, Room = Room };
+
+                    var updatedCourseGroup = _courseGroupService.UpdateGroup(id, courseGroup);
+
+                    if (updatedCourseGroup is null)
+                    {
+                        Helper.PrintConsole(ConsoleColor.Red, "Course Group not updated, please try again");
+                        goto SelectCorrectGroupId;
+                    }
+                    else
+                    {
+                        Helper.PrintConsole(ConsoleColor.Green, $"Course Group Id: {updatedCourseGroup.Id}, Course Group Name: {updatedCourseGroup.Name}, Course Group Teacher: {updatedCourseGroup.Teacher}, Course Group Room: {updatedCourseGroup.Room}");
+                    }
+                }
+                else
+                {
+                    Helper.PrintConsole(ConsoleColor.Red, "Course Group not found!");
+                    goto SelectCorrectGroupId;
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Add correct Course Group ID");
+                goto SelectCorrectGroupId;
+            }
         }
 
         public void DeleteGroup()
@@ -143,9 +268,15 @@ namespace ConsoleSystem.Controllers
                     Helper.PrintConsole(ConsoleColor.Green, $"Course Group Name: {courseGroup.Name}, Course Group Teacher: {courseGroup.Teacher}, Course Group Room: {courseGroup.Room}");
                 }
             }
+            else if(string.IsNullOrWhiteSpace(teacher))
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Please correct Teacher Name");
+                goto SelectCorrectTeacher;
+            }
             else
             {
                 Helper.PrintConsole(ConsoleColor.Red, "There are no groups belonging to this teacher.");
+                goto SelectCorrectTeacher;
             }
         }
 
@@ -172,6 +303,7 @@ namespace ConsoleSystem.Controllers
                 else
                 {
                     Helper.PrintConsole(ConsoleColor.Red, "There are no groups belonging to this room.");
+                    goto SelectCorrectRoom;
                 }
             }
             else
@@ -183,7 +315,7 @@ namespace ConsoleSystem.Controllers
 
         public void GetAllGroups()
         {
-            List<CourseGroup> courseGroups = _courseGroupService.GetAll();
+            List<CourseGroup> courseGroups = _courseGroupService.GetAllGroups();
 
             if (courseGroups.Count != 0)
             {
@@ -200,7 +332,24 @@ namespace ConsoleSystem.Controllers
 
         public void SearchGroup()
         {
+        SelectCorrectSearchName: Helper.PrintConsole(ConsoleColor.Blue, "Add CourseGroup Search Text");
 
+            string searchCourseGroupName = Console.ReadLine();
+
+            List<CourseGroup> courseGroups = _courseGroupService.Search(searchCourseGroupName);
+
+            if (courseGroups.Count != 0)
+            {
+                foreach (var courseGroup in courseGroups)
+                {
+                    Helper.PrintConsole(ConsoleColor.Green, $"Course Group Name: {courseGroup.Name}, Course Group Teacher: {courseGroup.Teacher}, Course Group Room: {courseGroup.Room}");
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Course Group not found!");
+                goto SelectCorrectSearchName;
+            }
         }
     }
 }

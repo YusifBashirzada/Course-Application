@@ -22,7 +22,15 @@ namespace RepositoryLayer.Repositories.Implementations
 
         public void Update(CourseGroup data)
         {
-            throw new NotImplementedException();
+            CourseGroup dbCourseGroup = Get(c => c.Id == data.Id);
+
+            if (dbCourseGroup is null) return;
+
+            dbCourseGroup.Name = data.Name;
+
+            dbCourseGroup.Teacher = data.Teacher;
+
+            dbCourseGroup.Room = data.Room;
         }
 
         public void Delete(CourseGroup data)

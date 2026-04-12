@@ -10,6 +10,7 @@ namespace ServiceLayer.Services.Interfaces
         CourseGroup GetGroupById(int id);
         List<CourseGroup> GetAllGroupsByTeacher(string teacher);
         List<CourseGroup> GetAllGroupsByRoom(int grouproom);
-        List<CourseGroup> GetAll();
+        List<CourseGroup> GetAllGroups();
+        List<CourseGroup> Search(string name);
     }
 }
