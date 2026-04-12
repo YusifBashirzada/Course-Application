@@ -8,5 +8,8 @@ namespace ServiceLayer.Services.Interfaces
         CourseGroup UpdateGroup(int id, CourseGroup courseGroup);
         void DeleteGroup(int id);
         CourseGroup GetGroupById(int id);
+        List<CourseGroup> GetAllGroupsByTeacher(string teacher);
+        List<CourseGroup> GetAllGroupsByRoom(int grouproom);
+        List<CourseGroup> GetAll();
     }
 }

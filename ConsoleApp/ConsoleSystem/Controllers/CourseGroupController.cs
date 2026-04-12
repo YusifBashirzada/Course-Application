@@ -23,7 +23,7 @@ namespace ConsoleSystem.Controllers
                 bool isItem = int.TryParse(item.ToString(), out int GroupTeacher);
                 if (isItem)
                 {
-                    Helper.PrintConsole(ConsoleColor.Red, "Add correct Teacher Name");
+                    Helper.PrintConsole(ConsoleColor.Red, "Add correct Teacher Name type");
                     goto SelectCorrectTeacher;
                 }
             }
@@ -58,7 +58,34 @@ namespace ConsoleSystem.Controllers
 
         public void DeleteGroup()
         {
+        SelectCorrectGroupId: Helper.PrintConsole(ConsoleColor.Blue, "Add CourseGroup Id");
 
+            string courseGroupId = Console.ReadLine();
+
+            int id;
+
+            bool isCourseGroupId = int.TryParse(courseGroupId, out id);
+
+            if (isCourseGroupId)
+            {
+                CourseGroup courseGroup = _courseGroupService.GetGroupById(id);
+
+                if (courseGroup != null)
+                {
+                    _courseGroupService.DeleteGroup(id);
+                    Helper.PrintConsole(ConsoleColor.Green, $"{courseGroup.Name} deleted succesfully!");
+                }
+                else
+                {
+                    Helper.PrintConsole(ConsoleColor.Red, "Course Group Not Found!");
+                    goto SelectCorrectGroupId;
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Course Group Not Found!");
+                goto SelectCorrectGroupId;
+            }
         }
 
         public void GetGroupById()
@@ -82,6 +109,7 @@ namespace ConsoleSystem.Controllers
                 else
                 {
                     Helper.PrintConsole(ConsoleColor.Red, "Course Group Not Found!");
+                    goto SelectCorrectGroupId;
                 }
             }
             else
@@ -89,6 +117,90 @@ namespace ConsoleSystem.Controllers
                 Helper.PrintConsole(ConsoleColor.Red, "Add correct Course Group Id Type");
                 goto SelectCorrectGroupId;
             }
+        }
+
+        public void GetAllGroupsByTeacher()
+        {
+        SelectCorrectTeacher: Console.WriteLine("Please enter Teacher name: ");
+            string teacher = Console.ReadLine();
+
+            foreach (char item in teacher)
+            {
+                bool isItem = int.TryParse(item.ToString(), out int Teacher);
+                if (isItem)
+                {
+                    Helper.PrintConsole(ConsoleColor.Red, "Add correct Teacher Name type");
+                    goto SelectCorrectTeacher;
+                }
+            }
+
+            List<CourseGroup> courseGroups = _courseGroupService.GetAllGroupsByTeacher(teacher);
+
+            if (courseGroups.Count != 0)
+            {
+                foreach (var courseGroup in courseGroups)
+                {
+                    Helper.PrintConsole(ConsoleColor.Green, $"Course Group Name: {courseGroup.Name}, Course Group Teacher: {courseGroup.Teacher}, Course Group Room: {courseGroup.Room}");
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "There are no groups belonging to this teacher.");
+            }
+        }
+
+        public void GetAllGroupsByRoom()
+        {
+        SelectCorrectRoom:  Console.WriteLine("Please enter Group Room: ");
+
+            string GroupRoom = Console.ReadLine();
+
+            int groupRoom;
+
+            bool iscourseGroupRoom = int.TryParse(GroupRoom, out groupRoom);
+
+            if (iscourseGroupRoom)
+            {
+                List<CourseGroup> courseGroups = _courseGroupService.GetAllGroupsByRoom(groupRoom);
+                if (courseGroups.Count != 0)
+                {
+                    foreach (var courseGroup in courseGroups)
+                    {
+                        Helper.PrintConsole(ConsoleColor.Green, $"Course Group Name: {courseGroup.Name}, Course Group Teacher: {courseGroup.Teacher}, Course Group Room: {courseGroup.Room}");
+                    }
+                }
+                else
+                {
+                    Helper.PrintConsole(ConsoleColor.Red, "There are no groups belonging to this room.");
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Add correct course Group room type");
+                goto SelectCorrectRoom;
+            }
+        }
+
+        public void GetAllGroups()
+        {
+            List<CourseGroup> courseGroups = _courseGroupService.GetAll();
+
+            if (courseGroups.Count != 0)
+            {
+                foreach (var courseGroup in courseGroups)
+                {
+                    Helper.PrintConsole(ConsoleColor.Green, $"Course Group Name: {courseGroup.Name}, Course Group Teacher: {courseGroup.Teacher}, Course Group Room: {courseGroup.Room}");
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Please add Course Groups!");
+            }
+        }
+
+        public void SearchGroup()
+        {
+
         }
     }
 }

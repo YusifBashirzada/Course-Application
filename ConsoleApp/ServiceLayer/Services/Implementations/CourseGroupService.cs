@@ -24,9 +24,16 @@ namespace ServiceLayer.Services.Implementations
             return courseGroup;
         }
 
-        public void DeleteGroup(int id)
+        public CourseGroup UpdateGroup(int id, CourseGroup courseGroup)
         {
             throw new NotImplementedException();
+        }
+
+        public void DeleteGroup(int id)
+        {
+            CourseGroup courseGroup = GetGroupById(id);
+
+            _coursegrouprepository.Delete(courseGroup);
         }
 
         public CourseGroup GetGroupById(int id)
@@ -38,9 +45,31 @@ namespace ServiceLayer.Services.Implementations
             return courseGroup;
         }
 
-        public CourseGroup UpdateGroup(int id, CourseGroup courseGroup)
+        public List<CourseGroup> GetAllGroupsByTeacher(string teacher)
         {
-            throw new NotImplementedException();
+            List<CourseGroup> resultteacher = new List<CourseGroup>();
+
+            foreach(var group in _coursegrouprepository.GetAll())
+            {
+                if (group.Teacher == teacher) resultteacher.Add(group);
+            }
+            return resultteacher;
         }
+        public List<CourseGroup> GetAllGroupsByRoom(int grouproom)
+        {
+            List<CourseGroup> resultroom = new List<CourseGroup>();
+
+            foreach(var group in _coursegrouprepository.GetAll())
+            {
+                if (group.Room == grouproom) resultroom.Add(group);
+            }
+            return resultroom;
+        }
+
+        public List<CourseGroup> GetAll()
+        {
+            return _coursegrouprepository.GetAll();
+        }
+
     }
 }

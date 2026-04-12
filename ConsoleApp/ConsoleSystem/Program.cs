@@ -38,6 +38,15 @@ namespace ConsoleSystem
                         case 4:
                             courseGroupController.GetGroupById();
                             break;
+                        case 5:
+                            courseGroupController.GetAllGroupsByTeacher();
+                            break;
+                        case 6:
+                            courseGroupController.GetAllGroupsByRoom();
+                            break;
+                        case 7:
+                            courseGroupController.GetAllGroups();
+                            break;
 
                     }
                 }

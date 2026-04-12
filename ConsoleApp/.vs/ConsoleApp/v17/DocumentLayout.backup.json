@@ -3,20 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4ABF731F-5055-446D-9BE7-D5D2CED9F70F}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\servicelayer\\services\\implementations\\coursegroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ABF731F-5055-446D-9BE7-D5D2CED9F70F}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\implementations\\coursegroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{229EFD6C-1562-4C32-8879-3A7AC6145D67}|ConsoleSystem\\ConsoleSystem.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\consolesystem\\controllers\\coursegroupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{229EFD6C-1562-4C32-8879-3A7AC6145D67}|ConsoleSystem\\ConsoleSystem.csproj|solutionrelative:consolesystem\\controllers\\coursegroupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\repositorylayer\\repositories\\implementations\\coursegrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9EC11F1-1D6A-4DFA-8F16-80C297F6A8C9}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\implementations\\coursegrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4ABF731F-5055-446D-9BE7-D5D2CED9F70F}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\servicelayer\\services\\interfaces\\igroupcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4ABF731F-5055-446D-9BE7-D5D2CED9F70F}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\interfaces\\igroupcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9566AC15-959B-4FCF-A071-EFDAE9344AC7}|DomainLayer\\DomainLayer.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9566AC15-959B-4FCF-A071-EFDAE9344AC7}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{229EFD6C-1562-4C32-8879-3A7AC6145D67}|ConsoleSystem\\ConsoleSystem.csproj|c:\\users\\msi\\desktop\\course-application\\consoleapp\\consolesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,69 +22,43 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CourseGroup.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\DomainLayer\\Entities\\CourseGroup.cs",
-              "RelativeDocumentMoniker": "DomainLayer\\Entities\\CourseGroup.cs",
-              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\DomainLayer\\Entities\\CourseGroup.cs",
-              "RelativeToolTip": "DomainLayer\\Entities\\CourseGroup.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T20:36:46.175Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IGroupCourseService.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ServiceLayer\\Services\\Interfaces\\IGroupCourseService.cs",
-              "RelativeDocumentMoniker": "ServiceLayer\\Services\\Interfaces\\IGroupCourseService.cs",
-              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ServiceLayer\\Services\\Interfaces\\IGroupCourseService.cs",
-              "RelativeToolTip": "ServiceLayer\\Services\\Interfaces\\IGroupCourseService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T20:32:02.609Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "CourseGroupRepository.cs",
-              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Implementations\\CourseGroupRepository.cs",
-              "RelativeDocumentMoniker": "RepositoryLayer\\Repositories\\Implementations\\CourseGroupRepository.cs",
-              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\RepositoryLayer\\Repositories\\Implementations\\CourseGroupRepository.cs",
-              "RelativeToolTip": "RepositoryLayer\\Repositories\\Implementations\\CourseGroupRepository.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBYAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T15:21:04.494Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "CourseGroupController.cs",
               "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ConsoleSystem\\Controllers\\CourseGroupController.cs",
               "RelativeDocumentMoniker": "ConsoleSystem\\Controllers\\CourseGroupController.cs",
               "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ConsoleSystem\\Controllers\\CourseGroupController.cs",
               "RelativeToolTip": "ConsoleSystem\\Controllers\\CourseGroupController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAADUAAAAAAAAAAAA1wMgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T13:59:29.56Z",
+              "WhenOpened": "2026-04-12T13:15:18.233Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "CourseGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ServiceLayer\\Services\\Implementations\\CourseGroupService.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\Services\\Implementations\\CourseGroupService.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ServiceLayer\\Services\\Implementations\\CourseGroupService.cs",
+              "RelativeToolTip": "ServiceLayer\\Services\\Implementations\\CourseGroupService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T09:36:59.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ConsoleSystem\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleSystem\\Program.cs",
               "ToolTip": "C:\\Users\\MSI\\Desktop\\Course-Application\\ConsoleApp\\ConsoleSystem\\Program.cs",
               "RelativeToolTip": "ConsoleSystem\\Program.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAQwCMAAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCYAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-10T06:09:45.832Z",
               "EditorCaption": ""
